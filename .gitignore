@@ -1,1 +1,8 @@
 /SD365MAP_GAEGUBU_LTE_V1/
+
+# Private uploader and excluded test builds
+/esp32_test/
+/esp32_test.zip
+/*uploader*
+/*uplodaer*
+*.key
